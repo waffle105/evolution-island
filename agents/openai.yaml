@@ -1,0 +1,4 @@
+interface:
+  display_name: "进化岛商业判断"
+  short_description: "查刘润演讲八章、拆 AI 落地阻力、算双账本，做季度经营诊断"
+  default_prompt: "用 $evolution-island 结合我给的资料做一次商业判断，说明依据、关键不确定性和验证动作。"
